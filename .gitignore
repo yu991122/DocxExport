@@ -1,0 +1,38 @@
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qmlproject.user
+
+# Build directories
+build/
+build-*/
+debug/
+release/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled files
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Qt generated files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Temporary files
+*.log
+*.tmp
+*.bak
